@@ -2,7 +2,7 @@
 
 A Streamlit app that estimates a person's **annual medical cost (USD)** from insurance, claims and health information. Built as a course project (Digital Skola, Group 4) on the Kaggle *Medical Insurance Cost Prediction* dataset (100,000 rows).
 
-**Live demo:** [https://YOUR-APP-NAME.streamlit.app](https://annualmedicalcost.streamlit.app)  
+**Live demo:** [https://annualmedicalcost.streamlit.app](https://annualmedicalcost.streamlit.app)  
 
 > For learning purposes only. This is not medical, insurance or financial advice.
 
